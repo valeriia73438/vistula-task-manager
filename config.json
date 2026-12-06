@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "https://REPLACE_PROJECT_ID.supabase.co",
-  "supabasePublishableKey": "sb_publishable_REPLACE_WITH_YOUR_PUBLIC_KEY",
+  "supabaseUrl": "https://cipodlphxnoeuivatwaz.supabase.co",
+  "supabasePublishableKey": "sb_publishable_33ICxxzZ_bfqBtHNZK_ZGg_OR6St3wy",
   "tableName": "tasks"
 }
