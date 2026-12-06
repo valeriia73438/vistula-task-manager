@@ -1,0 +1,34 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #172a3a; background: #f3f6f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 800px; margin: auto; padding: 44px 20px; }
+header { margin-bottom: 28px; }
+.eyebrow { font-size: .75rem; letter-spacing: .14em; color: #486074; font-weight: 700; }
+h1 { margin: 8px 0; font-size: clamp(2rem, 6vw, 3rem); }
+h2 { font-size: 1.2rem; margin-top: 0; }
+.panel, .task-item { background: white; border: 1px solid #d5dee7; border-radius: 14px; padding: 24px; }
+label { display: block; font-weight: 600; margin: 16px 0 7px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #8296a8; border-radius: 7px; font: inherit; }
+textarea { resize: vertical; }
+button { cursor: pointer; border: 1px solid transparent; border-radius: 7px; padding: 10px 15px; background: #1754bc; color: white; font: inherit; font-weight: 600; }
+button.secondary { background: white; border-color: #b7c5d3; color: #233f56; }
+button.delete-task { color: #a32626; }
+button:hover { filter: brightness(.94); }
+button:disabled { opacity: .55; cursor: wait; }
+:focus-visible { outline: 3px solid #e1a100; outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; margin: 24px 0 16px; }
+.list-heading h2 { margin: 0; }
+.task-item { margin-bottom: 14px; overflow-wrap: anywhere; }
+.task-title { margin: 0 0 8px; }
+.task-description { white-space: pre-wrap; color: #486074; }
+.task-status { display: inline-block; font-size: .85rem; padding: 5px 9px; background: #eef2f7; border-radius: 6px; }
+.completed .task-status { color: #145a37; background: #e4f5ea; }
+.completed .task-title { text-decoration: line-through; color: #526371; }
+#status-message { min-height: 1.5em; overflow-wrap: anywhere; }
+.error { color: #a32626; }
+.empty { padding: 24px; text-align: center; color: #486074; }
+footer { margin-top: 28px; }
+a { color: #1754bc; }
+[hidden] { display: none !important; }
+@media (max-width: 480px) { main { padding: 24px 14px; } .panel, .task-item { padding: 18px; } }
