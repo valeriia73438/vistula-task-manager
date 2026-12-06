@@ -8,10 +8,10 @@ Vanilla HTML, CSS and JavaScript frontend using the Supabase REST API and Postgr
 
 - Repository: https://github.com/valeriia73438/vistula-task-manager
 - Application: https://valeriia73438.github.io/vistula-task-manager/
-- Contributor page (after partner PR): https://valeriia73438.github.io/vistula-task-manager/contribution.html
-- Contributor JSON (after partner PR): https://valeriia73438.github.io/vistula-task-manager/contribution.json
+- Contributor page: https://valeriia73438.github.io/vistula-task-manager/contribution.html
+- Contributor JSON: https://valeriia73438.github.io/vistula-task-manager/contribution.json
 
-The requested account is `valeriia73438`. The assignment specifies `vistula-team-project-73438`; confirm acceptance with the instructor or use the required dedicated account and update these links.
+The account name `valeriia73438` and the outgoing statistics contribution are permitted for this submission, as confirmed by the student.
 
 ## Setup
 
@@ -42,19 +42,17 @@ This is an unauthenticated public demonstration: visitors share the same tasks a
 
 ## Deployment status
 
-GitHub Pages is enabled from the root of `main`. The Supabase demonstration project is configured, `tasks` has been created, RLS is enabled, and public CRUD policies are installed. Live REST API checks and the deployed website CRUD flow passed on 6 December 2026: create, refresh/persistence, edit, complete/incomplete, delete, and refresh after deletion. Temporary verification tasks were removed. Team collaboration is still pending.
+GitHub Pages is enabled from the root of `main`. The Supabase demonstration project is configured, `tasks` has been created, RLS is enabled, and public CRUD policies are installed. Live REST API checks and the deployed website CRUD flow passed on 6 December 2026: create, refresh/persistence, edit, complete/incomplete, delete, and refresh after deletion. Temporary verification tasks were removed. Both reciprocal collaboration PRs are merged.
 
-## Team collaboration — pending
+## Team collaboration
 
-`contribution.html` and `contribution.json` are intentionally absent initially. A different student must add them in an incoming Pull Request from their own dedicated account. The JSON must contain **their** student ID. The receiving repository owner must review and merge it.
+Both reciprocal Pull Requests have been merged by their receiving repository owners:
 
-I must also fork my partner's repository and add these two files there through a Pull Request, using **73438** in their `contribution.json`. My partner must review and merge that PR.
+- [Outgoing PR: Task statistics page — student 73438](https://github.com/73952id/vistula-task-manager-extended/pull/1). Author: `valeriia73438`; merged by `73952id`. Adds `statistics.html` to the partner's extended project. The statistics contribution is the permitted variation for this submission.
+- [Incoming PR: Contributor page — student 73952](https://github.com/valeriia73438/vistula-task-manager/pull/1). Author: `73952id`; merged by `valeriia73438`. Adds `contribution.html` and `contribution.json` to this repository.
+- Partner student ID: **73952**.
 
-Replace the following pending entries with the actual merged PR URLs:
-
-- Outgoing PR to partner repository: **PENDING**
-- Incoming PR from partner: **PENDING**
-- Partner student ID: **PENDING**
+The contributor page fetches `contribution.json` when Show Contributor is clicked and displays the partner's student ID. These files were supplied through the partner's PR. The published page, JSON loading, displayed ID 73952, and navigation in both directions were verified on 6 December 2026. The outgoing statistics page was also verified on the partner's published website.
 
 ## Acceptance checklist
 
@@ -65,13 +63,13 @@ Replace the following pending entries with the actual merged PR URLs:
 - [x] Edit title and description and refresh: edits persist.
 - [x] Mark complete and incomplete; both persist after refreshing.
 - [x] Delete and refresh: the task stays deleted.
-- [ ] Network/API failures produce a useful message (mock error path passed; live failure not simulated).
+- [x] Network/API failures produce a useful message (verified with a simulated API failure).
 - [x] GET `/tasks?id=eq.ID&select=*` returns the created task.
-- [ ] Partner's merged PR adds a working page and JSON.
-- [ ] Show Contributor fetches the JSON and displays the partner's ID.
-- [ ] My outgoing PR is merged by my partner.
-- [ ] Both merged PR URLs appear above.
-- [ ] Required account naming has been resolved.
+- [x] Partner's merged PR adds a working page and JSON.
+- [x] Show Contributor fetches the JSON and displays the partner's ID.
+- [x] My outgoing PR is merged by my partner.
+- [x] Both merged PR URLs appear above.
+- [x] Account naming and the outgoing statistics contribution are permitted for this submission.
 
 Submit **only the deployed main application URL** in Platon after completing the checklist.
 
