@@ -1,0 +1,5 @@
+{
+  "supabaseUrl": "https://REPLACE_PROJECT_ID.supabase.co",
+  "supabasePublishableKey": "sb_publishable_REPLACE_WITH_YOUR_PUBLIC_KEY",
+  "tableName": "tasks"
+}
