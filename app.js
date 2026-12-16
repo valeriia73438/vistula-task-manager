@@ -3,6 +3,9 @@
 const form = document.getElementById('task-form');
 const titleInput = document.getElementById('task-title');
 const descriptionInput = document.getElementById('task-description');
+const colorInput = document.getElementById('task-color');
+const DEFAULT_COLOR = '#1754bc';
+const normalizeColor = value => /^#[0-9a-f]{6}$/i.test(value) ? value : DEFAULT_COLOR;
 const submitButton = document.getElementById('task-submit');
 const cancelButton = document.getElementById('cancel-edit');
 const list = document.getElementById('task-list');
@@ -78,6 +81,7 @@ function renderTasks() {
     const item = document.createElement('article');
     item.className = 'task-item';
     item.dataset.id = String(task.id);
+    item.style.borderLeft = `6px solid ${normalizeColor(task.color)}`;
     item.classList.toggle('completed', task.completed);
     for (const [tag, className, value] of [
       ['h3', 'task-title', task.title],
@@ -128,7 +132,7 @@ form.addEventListener('submit', event => {
   const title = titleInput.value.trim();
   if (!title) { showStatus('Please enter a task title.', true); titleInput.focus(); return; }
   const id = editingId;
-  const record = { title, description: descriptionInput.value.trim() };
+  const record = { title, description: descriptionInput.value.trim(), color: normalizeColor(colorInput.value) };
   return runOperation(async () => {
     const changed = await request(id === null ? '' : `?id=eq.${encodeURIComponent(id)}`, {
       method: id === null ? 'POST' : 'PATCH',
@@ -151,6 +155,7 @@ list.addEventListener('click', event => {
     editingId = id;
     titleInput.value = task.title;
     descriptionInput.value = task.description || '';
+    colorInput.value = normalizeColor(task.color);
     submitButton.textContent = 'Save changes';
     document.getElementById('form-heading').textContent = 'Edit task';
     cancelButton.hidden = false;
