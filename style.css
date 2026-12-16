@@ -32,3 +32,5 @@ footer { margin-top: 28px; }
 a { color: #1754bc; }
 [hidden] { display: none !important; }
 @media (max-width: 480px) { main { padding: 24px 14px; } .panel, .task-item { padding: 18px; } }
+
+input[type="color"] { width: 72px; height: 44px; padding: 4px; cursor: pointer; }
